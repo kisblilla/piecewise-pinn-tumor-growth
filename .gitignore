@@ -1,0 +1,51 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Google Colab & Jupyter ---
+.ipynb_checkpoints
+.virtual_documents/
+
+# --- Project-Specific Outputs ---
+# We generally don't track binary outputs (images, zips) in Git
+results_extended/
+*.zip
+*.png
+*.jpg
+*.pdf
+
+# --- PyTorch & Data Models ---
+*.pt
+*.pth
+*.ckpt
+
+# --- Environment and IDE ---
+.env
+.venv
+venv/
+ENV/
+.vscode/
+.idea/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db

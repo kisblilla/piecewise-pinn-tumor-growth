@@ -1,4 +1,4 @@
-# Piecewise PINN for Tumor Parameter Discovery
+# Piecewise PINN for a Tumor Model Parameter Estimation
 
 A **Physics-Informed Neural Network (PINN)** framework designed to model tumor volume dynamics and estimate drug efficacy ($b$) from sparse experimental data.
 
